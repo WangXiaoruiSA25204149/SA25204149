@@ -1,0 +1,20 @@
+Package: SA25204149
+Type: Package
+Title: Final Project for Statistical Computing Class
+Version: 1.0
+Date: 2025-12-08
+Author: Xiaorui Wang
+Maintainer: Xiaorui Wang <3347073534@qq.com>
+Description: This package includes homework answers and functions for the Statistical Computing course. It uses Rcpp for high performance.
+License: GPL (>= 2)
+Imports: Rcpp, microbenchmark
+Suggests: knitr, rmarkdown
+VignetteBuilder: knitr
+LinkingTo: Rcpp
+Encoding: UTF-8
+RoxygenNote: 7.3.3
+Depends: 
+    R (>= 3.5)
+LazyData: true
+URL: https://github.com/WangXiaoruiSA25204149/SA25204149
+BugReports: https://github.com/WangXiaoruiSA25204149/SA25204149/issues
